@@ -5,8 +5,20 @@
 	"Description": "",
 	"Plugins": [
 		{
-			"Name": "DatasmithFBXImporter",
-			"Enabled": true
+			"Name": "Bridge",
+			"Enabled": false
+		},
+		{
+			"Name": "Fab",
+			"Enabled": false
+		},
+		{
+			"Name": "ChaosEditor",
+			"Enabled": false
+		},
+		{
+			"Name": "SkeletalMeshModelingTools",
+			"Enabled": false
 		}
 	]
 }

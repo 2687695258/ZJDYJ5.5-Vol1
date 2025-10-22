@@ -2,23 +2,5 @@
 	"FileVersion": 3,
 	"EngineAssociation": "5.5",
 	"Category": "",
-	"Description": "",
-	"Plugins": [
-		{
-			"Name": "Bridge",
-			"Enabled": false
-		},
-		{
-			"Name": "Fab",
-			"Enabled": false
-		},
-		{
-			"Name": "ChaosEditor",
-			"Enabled": false
-		},
-		{
-			"Name": "SkeletalMeshModelingTools",
-			"Enabled": false
-		}
-	]
+	"Description": ""
 }
